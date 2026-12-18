@@ -10,7 +10,10 @@ export default function Layout({ title, children }: LayoutProps) {
     <html lang="jp">
       <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content"
+        />
         <title>{title}</title>
         <link href="/styles/styles.css" rel="stylesheet" />
         <link
